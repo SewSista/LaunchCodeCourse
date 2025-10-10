@@ -18,3 +18,13 @@ console.log("In stock: " + productName + " " + stockID);
 let doll = "Barbie";
 let price = 30;
 console.log(doll * price);
+
+
+let bubblesAmount = "5";
+let wandNumber = 2;
+let bubblesCreated = (bubblesAmount * wandNumber);
+console.log("Fairies created " + bubblesCreated + " " + "bubbles!");
+
+
+
+
